@@ -1,0 +1,23 @@
+[
+    {
+        "nome": "Eccleston",
+        "idade": 16,
+        "sexo": "masculino",
+        "Cidade": "maputo",
+        "nacionalidade": "mocambicano"
+    },
+    {
+        "nome": "Teste1",
+        "idade": 17,
+        "sexo": "Masculino",
+        "Cidade": "Maputo",
+        "nacionalidade": "Mocambicana"
+    },
+    {
+        "nome": "Eue",
+        "idade": 12,
+        "sexo": "Masculino",
+        "Cidade": "Maputo",
+        "nacionalidade": "Mocambicana"
+    }
+]
